@@ -203,7 +203,7 @@ Gamma 校正提供了一种输出非线性的[映射机制](https://zhida.zhihu.
 
 值下，图像的明暗如表所示。相机默认不启用该功能
 
-[Gamma曲线图](images/image-9.png)
+![Gamma曲线图](images/image-9.png)
 
 在部分大恒相机的实际应用中，Gamma校正可以通过相机的设置菜单进行调节。用户可以根据具体需求调整Gamma值，以达到最佳的图像显示效果。
 
@@ -1372,5 +1372,4 @@ IoU > 0.5即 ∩＞0.5∪
 [2024-08-09 13\_32\_46-buff.avi](<files/2024-08-09 13_32_46-buff.avi>)
 
 [25test.avi](files/25test.avi)
-
 
