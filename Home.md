@@ -14,7 +14,7 @@
 
 <iframe src="https://flowus.cn/lihanchen/share/facb28a9-5d34-42a7-9bc8-630a182c3571" sandbox="allow-scripts allow-same-origin allow-presentation allow-forms allow-popups allow-downloads" allowfullscreen allow="encrypted-media; fullscreen; autoplay" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" style="width: 100%; min-height: 198.15326px; border-radius: 8px;"></iframe>
 
-[了解CV和RoboMaster视觉组.pdf](files/了解CV和RoboMaster视觉组.pdf)
+[了解CVandRoboMaster视觉组.pdf](files/CVandRoboMaster.pdf)
 
 > 【RM2024赛季-视觉算法开源】华南师范大学-PIONEER战队
 >
@@ -637,7 +637,7 @@ result.pitchAngle -= evalAngels/10.0;//因为每次循环都要/10，目的为�
 
 ![](images/0936059a387216ee99531c1d3884d81.jpg)
 
-[重力补偿.pdf](files/重力补偿.pdf)
+[重力补偿.pdf](files/weight.pdf)
 
 
 
@@ -716,7 +716,7 @@ float fitweight(double dis)
 
 ### 华南理工华南虎战队
 
-[卡尔曼滤波Clang.pdf](files/卡尔曼滤波Clang.pdf)
+[卡尔曼滤波Clang.pdf](files/Clang.pdf)
 
 
 
@@ -806,7 +806,7 @@ https://homes.cs.washington.edu/\~todorov/courses/cseP590/readings/tutorialEKF.p
 
 pnp解算英雄到R0距离再加上R0到基地位置
 
-[RM2022深圳大学RobotPilots战队年度技术突破奖-吊射英雄 经验分享文档.pdf.pdf](<files/RM2022深圳大学RobotPilots战队年度技术突破奖-吊射英雄 经验分享文档.pdf.pdf>)
+[RM2022深圳大学RobotPilots战队年度技术突破奖-吊射英雄.pdf](<files/RobotPilots.pdf>)
 
 ### 思路二
 
@@ -818,7 +818,7 @@ pnp解算英雄到R0距离再加上R0到基地位置
 
 ### 思路四
 
-[厦门大学 RCS 英雄吊射 赛季规划.pdf](<files/厦门大学 RCS 英雄吊射 赛季规划.pdf>)
+[厦门大学 RCS 英雄吊射 赛季规划.pdf](<files/RCS.pdf>)
 
 
 
@@ -924,7 +924,7 @@ if (能量机关旋转方向初始化)
 
 #### 大能量机关拟合
 
-[IRobot能量机关击打技术报告.pdf](files/IRobot能量机关击打技术报告.pdf)
+[IRobot能量机关击打技术报告.pdf](files/IRobot.pdf)
 
 ![](images/image-37.png)
 
