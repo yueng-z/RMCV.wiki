@@ -66,7 +66,7 @@
 
 流程图如下：
 
-![](images/微信图片_20240906202935.png)
+![](images/process.png)
 
 
 
