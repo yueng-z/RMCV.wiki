@@ -82,7 +82,7 @@
 
 ### ps:多串口模块
 
-![](images/微信图片_20250108213418.jpg)
+![](images/serial.jpg)
 
 与电控测试串口通信时，如果一个串口模块跑自瞄，另一串口模块跑其他功能
 
@@ -774,7 +774,7 @@ https://homes.cs.washington.edu/\~todorov/courses/cseP590/readings/tutorialEKF.p
 
 ![](images/image-30.png)
 
-![对于二次模型](<images/屏幕截图 2024-07-04 162913.png>)
+![对于二次模型](<images/formula.png>)
 
 系统有误差，无法在真实点线性化，这一刻的值因此需在上一刻线性化
 
