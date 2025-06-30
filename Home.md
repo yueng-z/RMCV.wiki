@@ -1359,17 +1359,5 @@ IoU > 0.5即 ∩＞0.5∪
 
 ## 调试素材
 
-[num4.avi]()
-
-[1234567.mp4](files/1234567.mp4)
-
-[source4.mp4](files/source4.mp4)
-
-[base1.mp4](files/base1.mp4)
-
-![](images/2.005.bmp)
-
-[2024-08-09 13\_32\_46-buff.avi](<files/2024-08-09 13_32_46-buff.avi>)
-
-[25test.avi](files/25test.avi)
+[ 调试素材](https://nd9cpb0p0g.feishu.cn/docx/SnOXdlf5LoZ2igxZbdLcpJxpn5e)
 
