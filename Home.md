@@ -1,5 +1,5 @@
 ## 引入
-[Robomaster](https://www.robomaster.com/zh-CN)
+[RoboMaster](https://www.robomaster.com/zh-CN)
 
 
 ***
@@ -10,11 +10,19 @@
 
 [开源材料](https://docs.qq.com/sheet/DUFlaU0FHZk1QS0l1?tab=bb08j2)
 
+[RoboMaster社区](https://bbs.robomaster.com/)
+
 ### **🔥救命啊\~**
+[算法开源专栏](https://bbs.robomaster.com/wiki/4577)
+
+[上交交龙战队博客](https://sjtu-robomaster-team.github.io/)
 
 [君瞄](https://flowus.cn/lihanchen/share/facb28a9-5d34-42a7-9bc8-630a182c3571)
 
+[vision_tutorial](https://github.com/NeoZng/vision_tutorial/tree/v1.0.0)
+
 [了解CVandRoboMaster视觉组.pdf](files/CVandRoboMaster.pdf)
+
 
 > 【RM2024赛季-视觉算法开源】华南师范大学-PIONEER战队
 >
@@ -48,7 +56,15 @@
 
 ### **🔥**计算机系学习文档
 
+[ oi-wiki](https://oi-wiki.org/)
 
+[ eBook分享大集合：主要以IT领域经典书籍收藏，以备不时之需。](https://github.com/zhangbc/eBooks)
+
+[ 计算机系学生科协技能引导文档](https://docs.net9.org/)
+
+[ VSCode插件配置](https://nd9cpb0p0g.feishu.cn/docx/SnOXdlf5LoZ2igxZbdLcpJxpn5e#share-VViwdfQSxoLmOJxXb0hcdhGynPs)
+
+[ GitHub基本撰写和格式语法](https://docs.github.com/zh/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 ***
 
@@ -56,7 +72,7 @@
 
 [ 视觉组资料整理](https://nd9cpb0p0g.feishu.cn/docx/FhGMdu4BloZd30xNR2Ec59zLnEc)
 
-
+[ rmcv101](https://github.com/deemoe404/rmcv/wiki/Robomaster-Machine-Vision-101)
 
 ***
 
