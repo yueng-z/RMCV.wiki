@@ -90,6 +90,10 @@
 
 ## 串口通信
 
+[ 机器视觉_通信协议](https://blog.csdn.net/weixin_41275726/article/details/102525639)
+
+[ 串口通讯_c板串口](https://blog.csdn.net/u010750137/article/details/99995284?ops_request_misc=&request_id=&biz_id=102&utm_term=robomastera%E5%8F%91%E9%80%81%E4%B8%B2%E5%8F%A3&utm_medium=distribute.pc_search_result.none-task-blog-2~all~sobaiduweb~default-1-99995284.142^v94^control&spm=1018.2226.3001.4187)
+
 基于雷达、飞镖、步兵、哨兵后，传统的一个兵种的MINI-PC/NUC和STM32之间内部通信显得捉襟见肘，基于上述原因我们需要一个支持多个设备通信，数据包相互转发的传输层协议
 
 在最简单的串口使用中，通信需要两条线路，一条用于发送，一条用于接收，在调试参数之前，视觉与电控需要提前对好**波特率、数据位、停止位、奇偶校验位**
@@ -143,7 +147,7 @@
 
 ### 推荐
 
-
+[ wjwwood/serial](https://github.com/wjwwood/serial)
 
 ***
 
@@ -268,9 +272,17 @@ do
 
 一款[图像标注](https://so.csdn.net/so/search?q=%E5%9B%BE%E5%83%8F%E6%A0%87%E6%B3%A8\&spm=1001.2101.3001.7020)工具
 
+[ Labelme安装](https://blog.csdn.net/qq_41931453/article/details/125757449)
+
+[ Labelme 标注软件 .exe下载、打包方法、32位(32bit)](https://blog.csdn.net/qq_32033383/article/details/127908706)
+
 本套自瞄采用[飞桨](https://aistudio.baidu.com/projectoverview/public?kw=opencv\&ad-from=1940)训练的模型
 
+[ 特征点检测（Landmark detection）](https://blog.csdn.net/csdn_xmj/article/details/117035861)
+
 基于CNN的目标检测
+
+[ 深度学习基础篇之深度神经网络（DNN）](https://blog.csdn.net/Fluentwater/article/details/130119720)
 
 ```c++
   blobFromImage(  InputArray image, 
@@ -498,8 +510,13 @@ void FindArmour(std::vector<rm::LightBlob> &lightBlobs, std::vector<rm::Armour> 
 ```
 
 梦开始的地方
+[ 装甲板识别](https://blog.csdn.net/qq_64659054/article/details/126674590?ops_request_misc=&request_id=&biz_id=102&utm_term=opencv%E8%AF%86%E5%88%AB%E8%A3%85%E7%94%B2%E6%9D%BFc++&utm_medium=distribute.pc_search_result.none-task-blog-2~all~sobaiduweb~default-5-126674590.142^v73^insert_down3,201^v4^add_ask,239^v2^insert_chatgpt&spm=1018.2226.3001.4187)
 
+[ 《零基础入门RM视觉》装甲板识别详解](https://blog.csdn.net/Burp_Boom/article/details/112972219?ops_request_misc=&request_id=&biz_id=102&utm_term=%E8%A3%85%E7%94%B2%E6%9D%BF%E8%AF%86%E5%88%AB&utm_medium=distribute.pc_search_result.none-task-blog-2~all~sobaiduweb~default-0-112972219.142^v73^insert_down3,201^v4^add_ask,239^v2^insert_chatgpt&spm=1018.2226.3001.4187)
 
+[ Robomaster基于传统算法的视觉识别教程](https://blog.csdn.net/weixin_45685193/article/details/123112639?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522167750260216782428688365%2522%252C%2522scm%2522%253A%252220140713.130102334.pc%255Fall.%2522%257D&request_id=167750260216782428688365&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~first_rank_ecpm_v1~rank_v31_ecpm-3-123112639-null-null.142^v73^insert_down3,201^v4^add_ask,239^v2^insert_chatgpt&utm_term=%E8%AF%86%E5%88%AB%E6%A1%86%E5%87%BA%E7%BA%A2%E8%89%B2%E7%81%AF%E6%9D%A1&spm=1018.2226.3001.4187)
+
+[ 基于OpenCV的RoboMaster装甲识别](https://blog.csdn.net/qq_42500340/article/details/123011232?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_utm_term~default-4-123011232-blog-112972219.235^v39^pc_relevant_anti_vip_base&spm=1001.2101.3001.4242.3&utm_relevant_index=7)
 
 ### Roi
 
@@ -542,11 +559,14 @@ outputimg:输出效果图
 
 数据预测
 
-
+[ 手把手教你基于SVM的数字识别](https://blog.csdn.net/Gen_TiC/article/details/135934066)
 
 ***
 
 ## 位姿解算
+[ 东南大学机器人俱乐部3SE战队算法组第四次培训——杂七杂八速成](https://www.bilibili.com/video/BV1tY4y1A7jd/?spm_id_from=333.1007.0.0&vd_source=95a6b4747d928a53e8985fb0fe78333d)
+
+[ solvePnP](https://www.cnblogs.com/champrin/p/17643086.html)
 
 [ 坐标系](https://nd9cpb0p0g.feishu.cn/docx/WG5OddCv2osVFGxkQgncOiNdn8g)
 
