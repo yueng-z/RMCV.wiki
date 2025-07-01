@@ -736,6 +736,11 @@ float fitweight(double dis)
 ***
 
 ## 普通预测
+[RoboMaster视觉教程 目标预测](https://blog.csdn.net/u010750137/article/details/101562648?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522169478679116800192210421%2522%252C%2522scm%2522%253A%252220140713.130102334..%2522%257D&request_id=169478679116800192210421&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~sobaiduend~default-1-101562648-null-null.142^v94^control&utm_term=robomaster%20%E9%A2%84%E6%B5%8B&spm=1018.2226.3001.4187)
+
+[卡尔曼滤波超详细推导和理解举例](https://blog.csdn.net/Fosu_Chenai/article/details/113112833?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522169493938816800188596105%2522%252C%2522scm%2522%253A%252220140713.130102334..%2522%257D&request_id=169493938816800188596105&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~sobaiduend~default-1-113112833-null-null.142^v94^control&utm_term=robomaster%E5%8D%A1%E5%B0%94%E6%9B%BC%E9%A2%84%E6%B5%8B&spm=1018.2226.3001.4187)
+
+[卡尔曼滤波器及其在云台控制中的应用](https://zhuanlan.zhihu.com/p/38745950)
 
 ### 参考过的几套
 
