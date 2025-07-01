@@ -1,4 +1,4 @@
-[飞书本文档](https://nd9cpb0p0g.feishu.cn/docx/SnOXdlf5LoZ2igxZbdLcpJxpn5e)
+[飞书版本](https://nd9cpb0p0g.feishu.cn/docx/SnOXdlf5LoZ2igxZbdLcpJxpn5e)
 
 ## 引入
 记录在RM战队期间所学知识
@@ -745,20 +745,25 @@ float fitweight(double dis)
 ### 参考过的几套
 
 野狼！！！
+[WolfVision](https://github.com/wildwolf-team/WolfVision_2023)
 
 ### 在收藏夹吸灰
 
 北理珠
+[YIHENG_ZHBIT_VISION](https://github.com/Brauzz/YIHENG_ZHBIT_VISION/tree/infantry)
 
 老古董
+[ 全角度高速稳定装甲板识别卡尔曼预测算法](https://bbs.robomaster.com/article/6101)
 
 ### 卡尔曼滤波
 
 [ 跟踪滤波](https://nd9cpb0p0g.feishu.cn/docx/SV6MdaHbGoAxRHxU9NJcjYRMnBh)
 
 **数学公式推导合集**
+[ DR_CAN的个人空间](https://space.bilibili.com/230105574/channel/collectiondetail?sid=1814741)
 
 ### 华南理工华南虎战队
+[ 从放弃到精通！卡尔曼滤波从理论到实践~](https://www.bilibili.com/video/BV1Rh41117MT/?spm_id_from=333.337.search-card.all.click)
 
 [卡尔曼滤波Clang.pdf](files/Clang.pdf)
 
@@ -767,10 +772,12 @@ float fitweight(double dis)
 ***
 
 ## 击打前哨站
+[ RM2024-英雄视觉开源 华中科技大学-狼牙](https://bbs.robomaster.com/article/41998)
 
 ### 思路一
 
 采样
+[ 前哨站中部装甲板击打策略](https://www.cnblogs.com/newsun-boki/p/16142850.html#_label0)
 
 ### 思路二
 
@@ -796,11 +803,19 @@ float fitweight(double dis)
 
 [tiang.m](files/tiang.m)
 
+[ 再浅谈球状模型](https://blog.csdn.net/m0_73658661/article/details/137017987?spm=1001.2014.3001.5502)
+
 #### 滞后的击打策略
+
+[ 反-快速小陀螺](https://www.bilibili.com/video/BV1Zu4y1C7AN/?spm_id_from=333.999.0.0&vd_source=95a6b4747d928a53e8985fb0fe78333d)
 
 ### 降自由度
 
+[ 青工会技术答辩-上海交通大学-步兵自瞄和英雄反前哨视觉算法](https://www.bilibili.com/video/BV1vX4y1W7U7/?spm_id_from=333.999.0.0&vd_source=95a6b4747d928a53e8985fb0fe78333d)
+
 ### 运动预测
+
+[ RoboMaster 2019 击打小陀螺](https://jachinshen.github.io/robomaster/2019/09/10/RoboMaster-2019-%E5%8F%8D%E5%B0%8F%E9%99%80%E8%9E%BA.html)
 
 1. **预测（Prediction）**：根据当前状态和非线性模型预测下一状态。
 
@@ -811,6 +826,8 @@ float fitweight(double dis)
 https://homes.cs.washington.edu/\~todorov/courses/cseP590/readings/tutorialEKF.pdf
 
 **华南师范大学君瞄ekf部分**
+
+[ 4.9君直播录屏](https://www.bilibili.com/video/BV1oX4y167RP/?spm_id_from=333.880.my_history.page.click&vd_source=fd841e3655f2e6f45827acd2780918d4)
 
 **部分推导笔记**
 
@@ -836,9 +853,11 @@ https://homes.cs.washington.edu/\~todorov/courses/cseP590/readings/tutorialEKF.p
 
 ### 尝试写时看的开源
 
+[RM2024赛季-反陀螺及能量机关算法开源 西北工业大学](https://bbs.robomaster.com/article/9508)
+
 ### 恒定速度运动和恒定加速度运动
 
-
+[滤波笔记二：运动模型（CV&CA&CTRV）](https://blog.csdn.net/ouok000/article/details/125999213)
 
 ***
 
@@ -1034,7 +1053,11 @@ hierarchy（可选）：用于存储轮廓之间的层次结构信息的容器
 
 ###### 再通过ContourArea()来筛选
 
+[ cv2.contourArea函数详解](https://blog.csdn.net/qq_38308388/article/details/129280461?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522FF8FB39F-0DB1-4CB4-9640-2F9C0FD32969%2522%252C%2522scm%2522%253A%252220140713.130102334..%2522%257D&request_id=FF8FB39F-0DB1-4CB4-9640-2F9C0FD32969&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~top_click~default-1-129280461-null-null.142^v100^pc_search_result_base1&utm_term=contourArea&spm=1018.2226.3001.4187)
+
 ###### 轮廓层级关系\&RETR\_TREE
+
+[ (十二) findContours函数的hierarchy详解](https://blog.csdn.net/lx_ros/article/details/126258801?ops_request_misc=%257B%2522request%255Fid%2522%253A%252259FA158E-7EEC-4025-ADB8-29AC410B0E51%2522%252C%2522scm%2522%253A%252220140713.130102334..%2522%257D&request_id=59FA158E-7EEC-4025-ADB8-29AC410B0E51&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~sobaiduend~default-1-126258801-null-null.142^v100^pc_search_result_base1&utm_term=findcontours%20hierarchy&spm=1018.2226.3001.4187)
 
 ```c++
 cv::findContours(binary_img, contours, hierarchy, cv::RETR_TREE, cv::CHAIN_APPROX_SIMPLE);
@@ -1089,7 +1112,7 @@ float dist = cv::norm(R标.center - target扇叶.center);
 
 ### 推荐
 
-
+[ RuneLab](https://github.com/SnocrashWang/RuneLab)
 
 ***
 
@@ -1247,6 +1270,7 @@ thread sendThread//发送
 ```
 
 #### 手眼标定
+[ 3D视觉工坊-手眼标定](https://blog.csdn.net/z504727099/article/details/115494147)
 
 读取存储的三轴
 
@@ -1329,9 +1353,17 @@ IoU > 0.5即 ∩＞0.5∪
 
 ## Opencv
 
+[ OpenCV 中文文档 4.0.0](https://opencv.apachecn.org/)
+
+[ opencv_C++ 入门强推！！！](https://www.bilibili.com/video/BV1Q54y1z7kz/?spm_id_from=333.337.search-card.all.click&vd_source=95a6b4747d928a53e8985fb0fe78333d)
+
+[ OpenCV入门 C++版](https://blog.csdn.net/Star_ID/article/details/122656593?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522168008745716800222849761%2522%252C%2522scm%2522%253A%252220140713.130102334..%2522%257D&request_id=168008745716800222849761&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~top_positive~default-1-122656593-null-null.142^v77^insert_down38,201^v4^add_ask,239^v2^insert_chatgpt&utm_term=c%2B%2B%20opencv&spm=1018.2226.3001.4187)
+
 在程序编写时，若采用double类型，之后矩阵运算也要用float定义
 
 **OpenCV教程**
+
+[ OpenCV-Python实战（1）——OpenCV简介与图像处理基础](https://blog.csdn.net/LOVEmy134611/article/details/119489496?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522164636464216780265479889%2522%252C%2522scm%2522%253A%252220140713.130102334..%2522%257D&request_id=164636464216780265479889&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~top_positive~default-1-119489496.pc_search_insert_ulrmf&utm_term=opencv&spm=1018.2226.3001.4187)
 
 > [ Opencv基本数据类型](https://nd9cpb0p0g.feishu.cn/docx/L1SSdzOGZoXAtfxCD33cd0r5nFg)
 >
@@ -1342,8 +1374,14 @@ IoU > 0.5即 ∩＞0.5∪
 ***
 
 ## C++编程
+[ 神经元猫 合集·Cherno C++ 中文
+](https://space.bilibili.com/364152971/channel/collectiondetail?sid=13909)
+
+[ 浙江大学 C++ 翁恺老师](https://www.bilibili.com/video/BV1dE41167hJ/?spm_id_from=333.337.search-card.all.click&vd_source=95a6b4747d928a53e8985fb0fe78333d)
 
 上手练习
+
+[ C&C++程序设计（计算机程序设计）](https://www.educoder.net/paths/co8zyp75)
 
 > [ Part1](https://nd9cpb0p0g.feishu.cn/docx/ZUofdBldtoCRVpx2Etqciz5nnkc)
 >
